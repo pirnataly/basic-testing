@@ -50,7 +50,6 @@ export class BankAccount {
     if (balance === null) {
       throw new SynchronizationFailedError();
     }
-
     this._balance = balance;
   }
 }
